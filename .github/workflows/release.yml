@@ -42,7 +42,7 @@ jobs:
           - php_version: '8.2'
             php_patch_version: '8.2.35'
           - php_version: '8.3'
-            php_patch_version: '8.3.36'
+            php_patch_version: '8.3.37'
           - php_version: '8.4'
             php_patch_version: '8.4.27'
     env:
